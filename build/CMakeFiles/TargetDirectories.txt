@@ -1,0 +1,3 @@
+/home/tiago-moulin/admin-mod/build/CMakeFiles/admin-mod.dir
+/home/tiago-moulin/admin-mod/build/CMakeFiles/edit_cache.dir
+/home/tiago-moulin/admin-mod/build/CMakeFiles/rebuild_cache.dir
